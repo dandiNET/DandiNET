@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi, saya Dandi👋
+Sedang berpindah karier ke bidang network dan cloud engineering.
+
+**Yang sedang saya pelajari:** MikroTik, Cisco Packet Tracer, VMware, Python
+
+**Proyek:** Monitoring MikroTik dengan alert Telegram, dashboard web, dan asisten AI (Gemini)
 
 <!--
 **dandiNET/DandiNET** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
